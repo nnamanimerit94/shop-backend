@@ -1,0 +1,379 @@
+/* ==========================================================================
+   1. Reset & Global Styles
+   ========================================================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif; /* Primary Font */
+}
+
+:root {
+    /* Color Branding Palette */
+    --brand-dark-green: #113619;
+    --brand-cream: #F5E7CC;
+    --brand-gold: #C08D38;
+    --form-bg: #FFFFFF;
+    --text-label: #A57C40;
+    --text-input: #333333;
+    --text-placeholder: #AAAAAA;
+    --border-color: #DDDDDD;
+}
+
+body {
+    background-color: var(--brand-cream);
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* For the cursive slogans */
+.GreatVibes {
+    font-family: 'Great Vibes', cursive;
+}
+
+/* ==========================================================================
+   2. Page Header & Slogan
+   ========================================================================= */
+.page-header {
+    background-color: var(--brand-dark-green);
+    /* Note: Add a semi-transparent textured image here for realism */
+    /* background-image: url('path/to/texture.png'); */
+    text-align: center;
+    padding: 30px 20px;
+    margin-bottom: -150px; /* To make the form overlay the header */
+    padding-bottom: 200px;
+}
+
+.logo-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 2.2rem;
+}
+
+.page-header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+}
+
+.page-header .slogan {
+    font-size: 1.6rem;
+    margin-top: 5px;
+    color: var(--brand-gold);
+}
+
+/* ==========================================================================
+   3. Main Content & Form
+   ========================================================================= */
+.main-content {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 10; /* Ensures form overlays the header */
+}
+
+.registration-form {
+    background-color: var(--form-bg);
+    width: 100%;
+    max-width: 900px;
+    border-radius: 20px;
+    padding: 60px 70px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    border: 2px solid var(--brand-dark-green);
+}
+
+/* Form Header Section */
+.form-header {
+    text-align: center;
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.form-header h2 {
+    color: var(--text-label);
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.form-header p {
+    color: var(--text-input);
+    font-size: 1rem;
+}
+
+.form-corner-logo {
+    position: absolute;
+    top: -30px;
+    right: -40px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    /* Insert the path to your circle logo here */
+    /* background-image: url('path/to/corner-logo.png'); */
+    background-color: #fff;
+    background-size: cover;
+}
+
+/* Form Grid */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 30px;
+}
+
+/* Helper to make fields span 2 columns */
+.span-2 {
+    grid-column: span 2;
+}
+
+/* Input Fields & Labels */
+.input-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--text-label);
+    margin-bottom: 8px;
+}
+
+.optional {
+    font-weight: 400;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"] {
+    width: 100%;
+    padding: 16px 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    font-size: 1rem;
+    color: var(--text-input);
+}
+
+input::placeholder {
+    color: var(--text-placeholder);
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--brand-gold);
+    box-shadow: 0 0 0 2px rgba(192, 141, 56, 0.2);
+}
+
+/* Special styling for phone input with flag */
+.phone-input-wrapper {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.phone-input-wrapper .flag {
+    padding: 0 10px 0 20px;
+    font-size: 1.3rem;
+}
+
+.phone-input-wrapper .country-code {
+    padding-right: 15px;
+    color: #333;
+    font-weight: 600;
+}
+
+.phone-input-wrapper input {
+    border: none;
+    border-left: 1px solid var(--border-color);
+    border-radius: 0;
+}
+
+/* Special styling for password fields with eye toggle */
+.password-wrapper {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   4. Form Footer (Features & Button)
+   ========================================================================= */
+.form-footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.features-list ul {
+    list-style: none;
+}
+
+.features-list li {
+    color: var(--text-input);
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.submit-button {
+    background-color: var(--brand-dark-green);
+    color: var(--brand-gold);
+    border: none;
+    border-radius: 40px;
+    font-weight: 600;
+    font-size: 1.3rem;
+    padding: 20px;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border: 1px solid var(--brand-gold);
+}
+
+.submit-button:hover {
+    background-color: #1a4a25; /* Slightly lighter shade for hover effect */
+}
+
+/* ==========================================================================
+   5. Page Footer (Icons)
+   ========================================================================= */
+.page-footer {
+    background-color: var(--brand-dark-green);
+    padding: 50px 20px 20px 20px;
+    text-align: center;
+    margin-top: -80px; /* Pulls it up to create the overal effect */
+    padding-top: 130px;
+}
+
+.footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 160px;
+}
+
+.icon-circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 1px solid var(--brand-gold);
+    color: var(--brand-gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2rem;
+}
+
+.footer-item p {
+    font-size: 0.8rem;
+    color: #FFFFFF;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+/* ==========================================================================
+   Sign-In Page Variations & Cleanups
+   ========================================================================= */
+
+/* Adjusting layout for a narrower, single column form stack */
+.signin-form {
+    max-width: 500px; /* Slimmer look for simple input fields */
+}
+
+.single-column {
+    grid-template-columns: 1fr !important; /* Overwrite the 2-column layout */
+    gap: 25px !important;
+}
+
+/* Flex layout row for aligned element header spacing */
+.label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.label-row label {
+    margin-bottom: 0; /* Clear previous baseline margins */
+}
+
+/* Links variations styling using the gold brand color palette */
+.forgot-link, 
+.switch-form-text a {
+    color: var(--text-label);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.forgot-link:hover, 
+.switch-form-text a:hover {
+    color: var(--brand-dark-green);
+    text-decoration: underline;
+}
+
+/* Custom alignment layout for Keep Me Logged In Checkbox */
+.remember-me-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.remember-me-container input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--brand-dark-green);
+    cursor: pointer;
+}
+
+.remember-me-container label {
+    font-size: 0.95rem;
+    color: var(--text-input);
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Redesigning form foot block to adjust buttons without layout side columns */
+.signin-footer {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.switch-form-text {
+    color: #555555;
+    font-size: 0.95rem;
+}

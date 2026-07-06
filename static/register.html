@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Merit Store</title>
+    <!-- Use Google Fonts for the exact typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    
+    <header class="page-header">
+        <div class="logo-group">
+            <span class="logo-icon">&#127811;</span> <!-- Leaf Icon -->
+            <h1>MERIT STORE</h1>
+        </div>
+        <p class="slogan GreatVibes">Making buying easy</p>
+    </header>
+
+    <main class="main-content">
+        
+        <form action="/register" class="registration-form">
+            
+            <header class="form-header">
+                <h2>Create New Account</h2>
+                <p>Making Purchase easy</p>
+                <!-- This logo is part of the image, we style it in CSS -->
+                <div class="form-corner-logo"></div> 
+            </header>
+
+            <!-- A grid container for the two-column fields -->
+            <div class="form-grid">
+                
+                <div class="input-group">
+                    <label for="firstName">First Name</label>
+                    <input type="text" id="firstName" name="firstName" placeholder="Enter first name" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="lastName">Last Name</label>
+                    <input type="text" id="lastName" name="lastName" placeholder="Enter last name" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="idNumber">Cluster Number</label>
+                    <input type="text" id="idNumber" name="clusterNumber" placeholder="Enter cluster number" required>
+                </div>
+
+                <div class="input-group phone-group">
+                    <label for="phoneNumber">Phone Number</label>
+                    <div class="phone-input-wrapper">
+                        <span class="flag">&#x1f1f3;&#x1f1ec;</span>  <!-- ZA Flag -->
+                        <span class="country-code">+234</span>
+                        <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="Enter phone number" required>
+                    </div>
+                </div>
+
+                <div class="input-group span-2">
+                    <label for="email">Email <span class="optional">[Optional]</span></label>
+                    <input type="email" id="email" name="email" placeholder="Enter email address">
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="password" name="password" placeholder="Enter password" required>
+                        <span class="toggle-password">&#128065;</span> <!-- Eye Icon -->
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Enter confirm password" required>
+                        <span class="toggle-password">&#128065;</span> <!-- Eye Icon -->
+                    </div>
+                </div>
+
+            </div> <!-- end form-grid -->
+
+            <footer class="form-footer">
+                
+                <div class="features-list">
+                    <ul>
+                        <li>&#10003; Premium Quality Food Items</li>
+                        <li>&#10003; Affordable Prices</li>
+                        <li>&#10003; Freshness Guaranteed</li>
+                        <li>&#10003; Trusted Brands</li>
+                    </ul>
+                </div>
+
+                <button type="submit" class="submit-button">Create Account</button>
+                
+            </footer>
+
+        </form> <!-- end registration-form -->
+
+    </main>
+
+    <footer class="page-footer">
+        <div class="footer-icons">
+            <div class="footer-item">
+                <div class="icon-circle">&#128737;</div> <!-- Shield Icon -->
+                <p>100% PURE & NATURAL</p>
+            </div>
+            <div class="footer-item">
+                <div class="icon-circle">&#x1F4B0;</div> <!-- Money Icon -->
+                <p>AFFORDABLE PRICES</p>
+            </div>
+            <div class="footer-item">
+                <div class="icon-circle">&#127941;</div> <!-- Ribbon Icon -->
+                <p>QUALITY GUARANTEED</p>
+            </div>
+            <div class="footer-item">
+                <div class="icon-circle">&#128722;</div> <!-- Cart Icon -->
+                <p>SHOP SMART LIVE WELL</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

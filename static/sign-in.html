@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - Merit Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="signin-body">
+    
+    <header class="page-header">
+        <div class="logo-group">
+            <span class="logo-icon">&#127811;</span> 
+            <h1>MERIT STORE</h1>
+        </div>
+        <p class="slogan GreatVibes">Making buying easy</p>
+    </header>
+
+    <main class="main-content">
+        
+        <form action="/login" method="POST" class="registration-form signin-form">
+            
+            <header class="form-header">
+                <h2>Welcome Back</h2>
+                <p>Sign in to your Merit Store account to continue</p>
+            </header>
+
+            <div class="form-grid single-column">
+                
+                <div class="input-group">
+                    <label for="loginIdentifier">Email or Phone Number</label>
+                    <input type="text" id="loginIdentifier" name="identifier" placeholder="Enter your email or phone number" required>
+                </div>
+
+                <div class="input-group">
+                    <div class="label-row">
+                        <label for="password">Password</label>
+                        <a href="/forgot-password" class="forgot-link">Forgot Password?</a>
+                    </div>
+                    <div class="password-wrapper">
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                        <span class="toggle-password" id="eyeToggle">&#128065;</span>
+                    </div>
+                </div>
+
+                <div class="remember-me-container">
+                    <input type="checkbox" id="rememberMe" name="rememberMe">
+                    <label for="rememberMe">Keep me signed in</label>
+                </div>
+
+            </div>
+
+            <footer class="form-footer signin-footer">
+                <button type="submit" class="submit-button">Sign In</button>
+                <p class="switch-form-text">
+                    Don't have an account? <a href="/register.html">Create Account</a>
+                </p>
+            </footer>
+
+        </form>
+
+    </main>
+
+    <footer class="page-footer">
+        <div class="footer-icons">
+            <div class="footer-item">
+                <div class="icon-circle">&#128737;</div>
+                <p>100% PURE & NATURAL</p>
+            </div>
+            <div class="footer-item">
+                <div class="icon-circle">&#x1F4B0;</div>
+                <p>AFFORDABLE PRICES</p>
+            </div>
+            <div class="footer-item">
+                <div class="icon-circle">&#127941;</div>
+                <p>QUALITY GUARANTEED</p>
+            </div>
+            <div class="footer-item">
+                <div class="icon-circle">&#128722;</div>
+                <p>SHOP SMART LIVE WELL</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const eyeToggle = document.getElementById('eyeToggle');
+        const passwordInput = document.getElementById('password');
+
+        eyeToggle.addEventListener('click', () => {
+            const isPassword = passwordInput.type === 'password';
+            passwordInput.type = isPassword ? 'text' : 'password';
+            eyeToggle.style.opacity = isPassword ? '1' : '0.5';
+        });
+    </script>
+</body>
+</html>
