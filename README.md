@@ -118,3 +118,5 @@ Built and working: signup/login, product catalog, cart, checkout (cash/transfer/
 Not built yet, worth doing next: an actual admin dashboard page (right now those are API-only routes), receipt screenshot upload handling, email/SMS notifications, rate limiting on login.
 
 Say the word and I'll build the admin dashboard page next, styled to match the buyer-facing site.
+
+# shop-backend
